@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<!-- saved from url=(0050)http://127.0.0.1:8000/auth/signup?next=/auth/login -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="origin-trial" content="A7vZI3v+Gz7JfuRolKNM4Aff6zaGuT7X0mf3wtoZTnKv6497cVMnhy03KDqX7kBz/q/iidW7srW31oQbBt4VhgoAAACUeyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGUuY29tOjQ0MyIsImZlYXR1cmUiOiJEaXNhYmxlVGhpcmRQYXJ0eVN0b3JhZ2VQYXJ0aXRpb25pbmczIiwiZXhwaXJ5IjoxNzU3OTgwODAwLCJpc1N1YmRvbWFpbiI6dHJ1ZSwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ==">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sigup page</title>
+    <link rel="stylesheet" href="./Sigup page_files/sign-up.css">
+    <link rel="stylesheet" href="./Sigup page_files/error.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script defer src="./Sigup page_files/login.js"></script>
+    <script type="text/javascript" async="" charset="utf-8" src="./Sigup page_files/recaptcha__en.js.download" crossorigin="anonymous" integrity="sha384-Q0U/84bZl+rolMR+kWDWd3jVlndOnfF6+gb6Mz8L3p9L2qU/sjKWEF0qetfsxymr"></script><script src="./Sigup page_files/api.js.download" async="" defer=""></script>
+
+  
+<style type="text/css" id="mytempCss">._8mqQwQ { display: none; } ._1TWLMK.icF5zO { opacity: 0.01; }</style></head>
+<body>
+  <main class="wrapper">
+
+    <!--   1️⃣  SIGN‑UP FORM  -->
+    <section class="left-panel">
+      <form class="form-card" method="POST" autocomplete="off">
+          <input type="hidden" name="csrfmiddlewaretoken" value="VM6qa6h0YI6kwQyfudpiyXkXveoBRbi6yUFwajYzBAKl8KjQfHkJCD1c01TBcYHB">
+        <div class="tabs">
+
+    
+        <a for="login" class="tab login" id="login-btn" href="http://127.0.0.1:8000/auth/login?next=/auth/login">Login</a>
+        <a for="signup" class="tab signup white" id="signup-btn" href="http://127.0.0.1:8000/auth/signup?next=/auth/login">Signup</a>
+     
+        </div>
+    
+        <div class="row">
+        <input type="text" name="first_name" placeholder="First name" required="">
+          <input type="text" name="last_name" placeholder="Last name" required="">
+        </div>
+
+        <div class="row">
+          <input type="email" name="email" placeholder="Email Address" autocomplete="off" required="">
+          <div class="field">
+            <input type="tel" name="mobile_no" pattern="[0-9]{10}" placeholder="Mobile number" required id="phone" onkeypress="validatePhoneNumber()">
+            <span id="ph"></span>
+          </div>
+          
+        </div>
+
+        <div class="row">
+          <div class="fieldPt">
+            <input type="password" name="password1" placeholder="Create Password" required id="pswrd" >
+            <span id="toggleBtn"></span>
+          </div>
+          <div class="fieldPt">
+            <input type="password" name="password2" placeholder="Confirm Password" required  id="pswrd2" >
+            <span id="toggleBtn2"></span>
+          </div>
+        </div>
+        <div class="row">
+          <div class="validation">
+            <ul>
+                <li id="lower">At least one lowercase character</li>
+                <li id="upper">At least one uppercase character</li>
+                <li id="number">At least one number</li>
+                
+                <li id="length">At least 8 character,<li id="special">At least one special character</li></li>
+            </ul>
+          </div>
+          <div class="msg-container">
+            <p id="msg"></p>
+          </div>
+          
+          
+        </div>
+      <div class="row">
+        <div class="g-recaptcha" data-sitekey="6LcVECMqAAAAAJPb8T00BvTJ9U4S6eUmca5gpwkh" placeholder="reCAPTCHA" aria-required=""><div style="width: 304px; height: 78px;"><div><iframe title="reCAPTCHA" width="304" height="78" role="presentation" name="a-1gsf34ti8pn6" frameborder="0" scrolling="no" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation allow-modals allow-popups-to-escape-sandbox allow-storage-access-by-user-activation" src="./Sigup page_files/anchor.html"></iframe></div><textarea id="g-recaptcha-response" name="g-recaptcha-response" class="g-recaptcha-response" style="width: 250px; height: 40px; border: 1px solid rgb(193, 193, 193); margin: 10px 25px; padding: 0px; resize: none; display: none;"></textarea></div><iframe style="display: none;" src="./Sigup page_files/saved_resource.html"></iframe></div>
+      </div>
+        <button type="submit" class="submit-btn">Signup</button>
+        <p class="extra">Already have an account? 
+          
+            <a class="link-colour" href="http://127.0.0.1:8000/auth/login?next=/auth/login">Login here</a>
+            
+        </p>
+      </form>
+    </section>
+
+    <!--   2️⃣  HERO / BRAND PANEL  -->
+    <aside class="right-panel">
+      <div class="brand">
+                 <a href="http://127.0.0.1:8000/"><img src="./Sigup page_files/logo.svg" alt="Placenow Logo" style="height: 20px;"></a>
+      </div>
+
+      <div class="tagline">
+        <h2>Get Started Now!</h2>
+        <p>Find your dream job.</p>
+      </div>
+    </aside>
+
+  </main>
+    <script src="./Sigup page_files/script.js.download" defer=""></script>
+    <script src="./Sigup page_files/error.js.download" defer=""></script>
+
+
+
+
+
+
+
+
+<div style="background-color: rgb(255, 255, 255); border: 1px solid rgb(204, 204, 204); box-shadow: rgba(0, 0, 0, 0.2) 2px 2px 3px; position: absolute; transition: visibility linear 0.3s, opacity 0.3s linear; opacity: 0; visibility: hidden; z-index: 2000000000; left: 0px; top: -10000px;"><div style="width: 100%; height: 100%; position: fixed; top: 0px; left: 0px; z-index: 2000000000; background-color: rgb(255, 255, 255); opacity: 0.05;"></div><div class="g-recaptcha-bubble-arrow" style="border: 11px solid transparent; width: 0px; height: 0px; position: absolute; pointer-events: none; margin-top: -11px; z-index: 2000000000;"></div><div class="g-recaptcha-bubble-arrow" style="border: 10px solid transparent; width: 0px; height: 0px; position: absolute; pointer-events: none; margin-top: -10px; z-index: 2000000000;"></div><div style="z-index: 2000000000; position: relative;"><iframe title="recaptcha challenge expires in two minutes" name="c-1gsf34ti8pn6" frameborder="0" scrolling="no" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation allow-modals allow-popups-to-escape-sandbox allow-storage-access-by-user-activation" src="./Sigup page_files/bframe.html" style="width: 100%; height: 100%;"></iframe></div></div></body></html>
