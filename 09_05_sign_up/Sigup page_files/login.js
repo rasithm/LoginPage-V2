@@ -34,10 +34,7 @@ toggleBtn2.onclick = function(){
 
 
 
-let lowerCase = document.getElementById('lower')
-let upperCase = document.getElementById('upper')
-let digit = document.getElementById('number')
-let specialChar = document.getElementById('special')
+let alphanumeric = document.getElementById('number');
 let minilength = document.getElementById('length')
 
 function validatePasswordComplexity(data){
