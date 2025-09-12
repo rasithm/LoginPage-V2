@@ -12,6 +12,7 @@ document.addEventListener('DOMContentLoaded', function () {
   const signupbtn = document.getElementById('signupbtn') || document.querySelector('.submit-btn');
   const ph = document.getElementById('ph');
   const phoneInputEl = document.getElementById('phone');
+  const validation = document.getElementById('validation')
 
   // validation list items (accepts old id 'number' for backward-compat)
   const minilength = document.getElementById('length');
@@ -58,9 +59,12 @@ document.addEventListener('DOMContentLoaded', function () {
       }
     });
   }
-
+  pswrd.addEventListener('keypress' , () => {
+    validation.style.display = 'flex';
+  })
   // password complexity: alphanumeric + length >= 8
   function validatePasswordComplexity(value) {
+    
     const hasAlpha = /[A-Za-z]/.test(value);
     const hasNumber = /[0-9]/.test(value);
     const lengthOK = value.length >= 8;

@@ -368,7 +368,7 @@ ul {
 
 
 .validation{
-  display: flex;
+  display: none;
   justify-content: center;
   height: 40px;
   /* background-color: #0065fd; */
