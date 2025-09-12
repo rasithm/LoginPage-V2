@@ -137,7 +137,7 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
   // attach event listeners if elements exist
-  if (pswrd) pswrd.addEventListener('input', function () { validatePasswordComplexity(pswrd.value); checkPasswordMatch(); });
+  if (pswrd) pswrd.addEventListener('input', function () { validatePasswordComplexity(pswrd.value);});
   if (pswrd2) pswrd2.addEventListener('input', checkPasswordMatch);
   if (phoneInputEl) phoneInputEl.addEventListener('input', validatePhoneNumber);
 
